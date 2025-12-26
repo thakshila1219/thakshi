@@ -1,0 +1,6 @@
+.vbox_background_center{
+   -fx-background-image:url("1234.jpg")
+}
+.vbox_background_right{
+    -fx-background-image:url("5678.jpg")
+}
