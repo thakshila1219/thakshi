@@ -9,6 +9,8 @@
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.Region?>
@@ -17,9 +19,14 @@
 
 <AnchorPane prefHeight="700.0" prefWidth="1209.0" style="-fx-background-color: #E9F1F6; -fx-background-radius: 10; -fx-border-color: blue; -fx-border-width: 3px; -fx-border-radius: 10;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.project.printify.controller.OrderPageController">
    <children>
-      <VBox layoutX="854.0" layoutY="46.0" prefHeight="634.0" prefWidth="250.0" spacing="2.0">
+      <ImageView cache="true" fitHeight="700.0" fitWidth="1209.0" opacity="0.24" pickOnBounds="true" AnchorPane.bottomAnchor="3.2000000000000455" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="3.7999999999999545" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@../images/backgroundimage.png" />
+         </image>
+      </ImageView>
+      <VBox layoutX="854.0" layoutY="46.0" prefHeight="634.0" prefWidth="250.0" spacing="2.0" AnchorPane.bottomAnchor="29.20000000000016" AnchorPane.leftAnchor="854.0" AnchorPane.topAnchor="42.40000000000009">
          <children>
-            <HBox alignment="CENTER_LEFT" spacing="2.0" style="-fx-background-color: purple; -fx-background-radius: 10 10 0 0; -fx-padding: 12;">
+            <HBox alignment="CENTER_LEFT" spacing="2.0" style="-fx-background-color: #595E7D; -fx-background-radius: 10 10 0 0; -fx-padding: 12; -fx-border-color: #010714; -fx-border-radius: 9;">
                <children>
                   <Label prefHeight="22.0" prefWidth="170.0" style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 16;" text="ORDER SUMMARY">
                      <HBox.margin>
@@ -28,7 +35,7 @@
                   </Label>
                </children>
             </HBox>
-            <TableView fx:id="tableProduct" prefHeight="401.0" prefWidth="300.0" style="-fx-border-color: purple; -fx-border-width: 0 1 0 1;" >
+            <TableView fx:id="tableProduct" prefHeight="401.0" prefWidth="300.0" style="-fx-border-color: #010714; -fx-border-width: 0 1 0 1; -fx-background-color: #C1CCE8;">
                <columns>
                   <TableColumn fx:id="colProduct" prefWidth="95.0" text="PRODUCT" />
                   <TableColumn fx:id="colQty" prefWidth="39.0" text="QTY" />
@@ -38,7 +45,7 @@
                   <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
                </columnResizePolicy>
             </TableView>
-            <VBox spacing="10" style="-fx-background-color: #d8b4fe; -fx-border-color: purple; -fx-border-width: 1; -fx-border-radius: 0 0 10 10; -fx-padding: 15 15 10 15;">
+            <VBox spacing="10" style="-fx-background-color: #A0A7B8; -fx-border-color: #010714; -fx-border-width: 1; -fx-border-radius: 0 0 10 10; -fx-padding: 15 15 10 15;">
                <children>
                   <HBox alignment="CENTER_RIGHT">
                      <children>
@@ -78,25 +85,15 @@
       </VBox>
       <VBox layoutX="48.0" layoutY="57.0" prefHeight="430.0" prefWidth="800.0" spacing="20.0">
          <children>
-            <Label text="Order Management" textFill="#023c73">
+            <Label prefHeight="49.0" prefWidth="418.0" text="Order Management" textFill="#023c73">
                <font>
-                  <Font name="Corbel Bold" size="35.0" />
+                  <Font name="Georgia Bold" size="35.0" />
                </font>
                <VBox.margin>
                   <Insets bottom="50.0" left="10.0" />
                </VBox.margin>
             </Label>
             <HBox prefHeight="25.0" prefWidth="1153.0">
-               <children>
-                  <Label text="Customer Details" textAlignment="CENTER">
-                     <font>
-                        <Font name="System Bold" size="14.0" />
-                     </font>
-                     <HBox.margin>
-                        <Insets right="20.0" />
-                     </HBox.margin>
-                  </Label>
-               </children>
                <VBox.margin>
                   <Insets bottom="-20.0" />
                </VBox.margin>
@@ -111,7 +108,7 @@
                         <Insets left="20.0" right="20.0" />
                      </HBox.margin>
                   </Label>
-                  <ComboBox fx:id="cmdCustomerId" onAction="#onActionCustomerId" prefWidth="130.0" style="-fx-background-color: white; -fx-border-color: #2196f3; -fx-background-radius: 5; -fx-border-radius: 5;" />
+                  <ComboBox fx:id="cmdCustomerId" onAction="#onActionCustomerId" prefWidth="130.0" style="-fx-background-color: white; -fx-border-color: #010714; -fx-background-radius: 13; -fx-border-radius: 13;" />
                   <Label text="Name" textAlignment="CENTER">
                      <font>
                         <Font name="System Bold" size="14.0" />
@@ -120,7 +117,7 @@
                         <Insets left="50.0" right="48.0" />
                      </HBox.margin>
                   </Label>
-                  <Label fx:id="lblName" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <Label fx:id="lblName" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: E9F1F6; -fx-border-color: #010714; -fx-border-radius: 13; -fx-background-radius: 13;" />
                </children>
                <VBox.margin>
                   <Insets bottom="10.0" />
@@ -136,7 +133,7 @@
                         <Insets left="20.0" right="45.0" />
                      </HBox.margin>
                   </Label>
-                  <Label fx:id="lblOrderId" prefHeight="30.0" prefWidth="130.0" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <Label fx:id="lblOrderId" prefHeight="30.0" prefWidth="130.0" style="-fx-background-color: E9F1F6; -fx-border-color: #010714; -fx-border-radius: 13; -fx-background-radius: 13;" />
                   <Label text="Product Id" textAlignment="CENTER">
                      <font>
                         <Font name="System Bold" size="14.0" />
@@ -145,20 +142,15 @@
                         <Insets left="53.0" right="15.0" />
                      </HBox.margin>
                   </Label>
-                  <ComboBox fx:id="cmdProductId" onAction="#onActionProductDetails" prefWidth="150.0" style="-fx-background-color: white; -fx-border-color: #2196f3; -fx-background-radius: 5; -fx-border-radius: 5;" />
+                  <ComboBox fx:id="cmdProductId" onAction="#onActionProductDetails" prefWidth="150.0" style="-fx-background-color: white; -fx-border-color: #010714; -fx-background-radius: 13; -fx-border-radius: 13;" />
                </children>
             </HBox>
+            <Label text="Product Details:" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
             <HBox prefHeight="25.0" prefWidth="1153.0">
-               <children>
-                  <Label text="Product Details" textAlignment="CENTER">
-                     <font>
-                        <Font name="System Bold" size="14.0" />
-                     </font>
-                     <HBox.margin>
-                        <Insets right="20.0" />
-                     </HBox.margin>
-                  </Label>
-               </children>
                <VBox.margin>
                   <Insets bottom="-20.0" />
                </VBox.margin>
@@ -173,7 +165,7 @@
                         <Insets left="20.0" right="5.0" />
                      </HBox.margin>
                   </Label>
-                  <Label fx:id="lblProductName" prefHeight="30.0" prefWidth="130.0" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <Label fx:id="lblProductName" prefHeight="30.0" prefWidth="130.0" style="-fx-background-color: E9F1F6; -fx-border-color: #010714; -fx-border-radius: 13; -fx-background-radius: 13;" />
                   <Label text="Price" textAlignment="CENTER">
                      <font>
                         <Font name="System Bold" size="14.0" />
@@ -182,7 +174,7 @@
                         <Insets left="30.0" right="10.0" />
                      </HBox.margin>
                   </Label>
-                  <Label fx:id="lblPrice" prefHeight="30.0" prefWidth="80.0" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <Label fx:id="lblPrice" prefHeight="30.0" prefWidth="80.0" style="-fx-background-color: E9F1F6; -fx-border-color: #010714; -fx-border-radius: 13; -fx-background-radius: 13;" />
                   <Label text="QtyOnHand" textAlignment="CENTER">
                      <font>
                         <Font name="System Bold" size="14.0" />
@@ -191,7 +183,7 @@
                         <Insets left="30.0" right="10.0" />
                      </HBox.margin>
                   </Label>
-                  <Label fx:id="lblQtyOnHand" prefHeight="30.0" prefWidth="70.0" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <Label fx:id="lblQtyOnHand" prefHeight="30.0" prefWidth="70.0" style="-fx-background-color: E9F1F6; -fx-border-color: #010714; -fx-border-radius: 13; -fx-background-radius: 13;" />
                </children>
                <VBox.margin>
                   <Insets bottom="10.0" />
@@ -207,7 +199,7 @@
                         <Insets left="20.0" right="42.0" />
                      </HBox.margin>
                   </Label>
-                  <TextField fx:id="textQty" prefHeight="30.0" prefWidth="130.0" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <TextField fx:id="textQty" prefHeight="30.0" prefWidth="130.0" style="-fx-background-color: E9F1F6; -fx-border-color: #010714; -fx-border-radius: 13; -fx-background-radius: 13;" />
                   <Label text="Pay" textAlignment="CENTER">
                      <font>
                         <Font name="System Bold" size="14.0" />
@@ -216,12 +208,12 @@
                         <Insets left="55.0" right="57.0" />
                      </HBox.margin>
                   </Label>
-                  <ChoiceBox fx:id="cmdPay" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: white; -fx-border-color: #2196f3; -fx-background-radius: 5; -fx-border-radius: 5;" />
+                  <ChoiceBox fx:id="cmdPay" prefHeight="30.0" prefWidth="150.0" style="-fx-background-color: white; -fx-border-color: #010714; -fx-background-radius: 13; -fx-border-radius: 13;" />
                </children>
             </HBox>
             <HBox alignment="CENTER_RIGHT" prefHeight="30.0" prefWidth="642.0">
                <children>
-                  <Button mnemonicParsing="false" onAction="#onActionAddToCart" prefWidth="100.0" style="-fx-background-color: #74b9ff; -fx-border-color: #0984e3; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="Add Cart">
+                  <Button mnemonicParsing="false" onAction="#onActionAddToCart" prefWidth="100.0" style="-fx-background-color: #74b9ff; -fx-border-color: #173357; -fx-background-radius: 13; -fx-border-radius: 13; -fx-border-width: 3;" text="Add Cart">
                      <font>
                         <Font name="System Bold" size="12.0" />
                      </font>
@@ -236,14 +228,14 @@
             </HBox>
          </children>
       </VBox>
-      <HBox layoutX="32.0" layoutY="578.0" prefHeight="32.0" prefWidth="790.0" spacing="5.0" style="-fx-background-color: #d8b4fe; -fx-border-color: purple; -fx-border-width: 2; -fx-border-radius: 10; -fx-background-radius: 10;">
+      <HBox layoutX="32.0" layoutY="578.0" prefHeight="32.0" prefWidth="790.0" spacing="5.0" style="-fx-background-color: #C1CCE8; -fx-border-color: #010714; -fx-border-width: 3; -fx-border-radius: 13; -fx-background-radius: 13;">
          <children>
             <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="32.0" prefWidth="53.0" text="A/PAID" textFill="PURPLE">
                <font>
                   <Font name="System Bold" size="13.0" />
                </font>
             </Label>
-            <TextField fx:id="txtPaid" alignment="CENTER" onKeyReleased="#onKeyBalance" prefHeight="32.0" prefWidth="80.0" style="-fx-border-color: Blue; -fx-background-radius: 5; -fx-border-radius: 5; -fx-background-color: E9F1F6;" />
+            <TextField fx:id="txtPaid" alignment="CENTER" onKeyReleased="#onKeyBalance" prefHeight="32.0" prefWidth="80.0" style="-fx-border-color: Blue; -fx-background-radius: 13; -fx-border-radius: 13; -fx-background-color: E9F1F6;" />
             <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="32.0" prefWidth="64.0" text="BALANCE" textFill="PURPLE">
                <font>
                   <Font name="System Bold" size="13.0" />
@@ -252,12 +244,12 @@
                   <Insets left="5.0" />
                </HBox.margin>
             </Label>
-            <Label fx:id="lblBalance" alignment="CENTER" prefHeight="32.0" prefWidth="80.0" style="-fx-border-color: Blue; -fx-border-radius: 5; -fx-background-color: E9F1F6; -fx-background-radius: 5;">
+            <Label fx:id="lblBalance" alignment="CENTER" prefHeight="32.0" prefWidth="80.0" style="-fx-border-color: Blue; -fx-border-radius: 13; -fx-background-color: E9F1F6; -fx-background-radius: 13;">
                <font>
                   <Font name="System Bold" size="13.0" />
                </font>
             </Label>
-            <Button fx:id="btnConfirm" mnemonicParsing="false" onAction="#onActionConfirm" prefWidth="100.0" style="-fx-background-color: #55efc4; -fx-border-color: #00b894; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="COMFIRM">
+            <Button fx:id="btnConfirm" mnemonicParsing="false" onAction="#onActionConfirm" prefWidth="100.0" style="-fx-background-color: #55efc4; -fx-border-color: #173357; -fx-background-radius: 13; -fx-border-radius: 13; -fx-border-width: 3;" text="COMFIRM">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>
@@ -265,7 +257,7 @@
                   <Insets left="20.0" />
                </HBox.margin>
             </Button>
-            <Button fx:id="btnClear" mnemonicParsing="false" onAction="#onActionClear" prefWidth="100.0" style="-fx-background-color: #ff7675; -fx-border-color: #d63031; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="CLEAR">
+            <Button fx:id="btnClear" mnemonicParsing="false" onAction="#onActionClear" prefWidth="100.0" style="-fx-background-color: #ff7675; -fx-border-color: #173357; -fx-background-radius: 13; -fx-border-radius: 13; -fx-border-width: 3;" text="CLEAR">
                <font>
                   <Font name="System Bold" size="12.0" />
                </font>

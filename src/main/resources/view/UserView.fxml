@@ -1,16 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.effect.DropShadow?>
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
 <AnchorPane fx:id="ancUserView" prefHeight="900.0" prefWidth="1440.0" style="-fx-background-color: #d0efff;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.project.printify.controller.UserViewController">
     <children>
+      <ImageView fitHeight="900.0" fitWidth="1440.0" opacity="0.24" pickOnBounds="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@../images/backgroundimage.png" />
+         </image>
+      </ImageView>
 
         <!-- Side Menu -->
         <AnchorPane layoutY="80.0" prefHeight="700.0" prefWidth="200.0" style="-fx-background-color: #023c73; -fx-background-radius: 10;" AnchorPane.leftAnchor="5.0">
@@ -31,15 +43,15 @@
                             <font><Font name="System Bold" size="14.0" /></font>
                         </Button>
 
-                        <Button fx:id="btnCourse" layoutX="10.0" layoutY="270.0" onAction="#onCourse" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="   REPORTS" textFill="WHITE">
+                        <Button fx:id="btnCourse" layoutX="11.0" layoutY="231.0" onAction="#onCourse" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="Supplier" textFill="WHITE">
                             <font><Font name="System Bold" size="14.0" /></font>
                         </Button>
 
-                        <Button fx:id="btnBooking" layoutX="10.0" layoutY="150.0" onAction="#onBooking" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="      BOOKING" textFill="WHITE">
+                        <Button fx:id="btnBooking" layoutX="10.0" layoutY="321.0" onAction="#onBooking" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="Report" textFill="WHITE">
                             <font><Font name="System Bold" size="14.0" /></font>
                         </Button>
 
-                        <Button fx:id="btnInstructor" layoutX="10.0" layoutY="230.0" onAction="#onInstructor" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="      SUPPLIER" textFill="WHITE">
+                        <Button fx:id="btnInstructor" layoutX="11.0" layoutY="191.0" onAction="#onInstructor" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="PAYMENT" textFill="WHITE">
                             <font><Font name="System Bold" size="14.0" /></font>
                         </Button>
 
@@ -48,11 +60,6 @@
                         <Button fx:id="btnLogout" layoutX="10.0" layoutY="520.0" onAction="#onLogout" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="Logout" textFill="WHITE">
                             <font><Font name="System Bold" size="14.0" /></font>
                         </Button>
-
-                        <!-- Icons -->
-                        <ImageView fx:id="pngDashboard" fitHeight="20.0" fitWidth="20.0" layoutX="38.0" layoutY="36.0" preserveRatio="true">
-                            <image><Image url="@../images/dashboard(1).png" /></image>
-                        </ImageView>
                         <ImageView fx:id="pngRegister" fitHeight="25.0" fitWidth="22.0" layoutX="38.0" layoutY="76.0" preserveRatio="true">
                             <image><Image url="@../images/registration.png" /></image>
                         </ImageView>
@@ -61,9 +68,6 @@
                         </ImageView>
                         <ImageView fx:id="pngCourse" fitHeight="20.0" fitWidth="20.0" layoutX="38.0" layoutY="276.0" preserveRatio="true">
                             <image><Image url="@../images/course.png" /></image>
-                        </ImageView>
-                        <ImageView fx:id="pngBooking" fitHeight="20.0" fitWidth="20.0" layoutX="38.0" layoutY="156.0" preserveRatio="true">
-                            <image><Image url="@../images/Loginpageimage.jpg" /></image>
                         </ImageView>
                         <ImageView fx:id="pngInstructor" fitHeight="20.0" fitWidth="20.0" layoutX="38.0" layoutY="236.0" preserveRatio="true">
                             <image><Image url="@../images/report.png" /></image>
@@ -74,17 +78,12 @@
                         <ImageView fx:id="pngLogout" fitHeight="20.0" fitWidth="20.0" layoutX="38.0" layoutY="526.0" preserveRatio="true">
                             <image><Image url="@../images/logout.png" /></image>
                         </ImageView>
-                        <Button fx:id="btnPayment" layoutX="10.0" layoutY="190.0" onAction="#onPayment" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="      PAYMENT" textFill="WHITE">
+                        <Button fx:id="btnPayment" layoutX="10.0" layoutY="153.0" onAction="#onPayment" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="ORDER" textFill="WHITE">
                             <font>
                                 <Font name="System Bold" size="14.0" />
                             </font>
                         </Button>
-                        <ImageView fx:id="pngPayment" fitHeight="20.0" fitWidth="20.0" layoutX="38.0" layoutY="196.0" preserveRatio="true">
-                            <image>
-                                <Image url="@../images/Loginpageimage.jpg" />
-                            </image>
-                        </ImageView>
-                  <Button fx:id="btnUsers" layoutX="11.0" layoutY="321.0" onAction="#onUsers" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="   USERS" textFill="WHITE">
+                  <Button fx:id="btnUsers" layoutX="10.0" layoutY="271.0" onAction="#onUsers" prefHeight="25.0" prefWidth="180.0" style="-fx-background-color: #187bcd; -fx-border-radius: 10px;" text="   USERS" textFill="WHITE">
                      <font>
                         <Font name="System Bold" size="14.0" />
                      </font>
@@ -112,7 +111,7 @@
                 </ImageView>
                 <Label layoutX="100.0" layoutY="15.0" prefHeight="58.0" prefWidth="656.0" text="Printify T-Shirt Printing Shop" textFill="#03254c">
                     <font>
-                        <Font name="System Bold" size="40.0" />
+                        <Font name="Georgia Bold" size="40.0" />
                     </font>
                     <effect>
                         <DropShadow color="#00b4d8" spread="0.2" />
@@ -122,6 +121,118 @@
         </Pane>
 
         <!-- Main Content Area -->
-        <AnchorPane fx:id="ancMainContainer" layoutX="203.0" layoutY="80.0" prefHeight="700.0" prefWidth="1140.0" AnchorPane.leftAnchor="210.0" />
+        <AnchorPane fx:id="ancMainContainer" layoutX="203.0" layoutY="80.0" prefHeight="700.0" prefWidth="1140.0" AnchorPane.leftAnchor="210.0">
+         <children>
+            <Label layoutX="21.0" layoutY="14.0" style="-fx-font-weight: bold; -fx-text-fill: black;" text="Dashboard">
+               <font>
+                  <Font name="Calibri Bold" size="28.0" />
+               </font>
+            </Label>
+            <VBox layoutX="21.0" layoutY="74.0" prefHeight="120.0" prefWidth="220.0" style="-fx-background-color: white; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, #00000033, 5, 0, 2, 2);">
+               <padding>
+                  <Insets left="20" top="15" />
+               </padding>
+               <children>
+                  <Label style="-fx-font-weight: bold; -fx-text-fill: #1e3a8a;" text="Total Students">
+                     <font>
+                        <Font size="16" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblTotalStudents" prefHeight="24.0" prefWidth="37.0" style="-fx-text-fill: #27ae60;" text="65">
+                     <font>
+                        <Font name="System Bold" size="32.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox layoutX="275.0" layoutY="74.0" prefHeight="120" prefWidth="220.0" style="-fx-background-color: white; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, #00000033, 5, 0, 2, 2);">
+               <padding>
+                  <Insets left="20" top="15" />
+               </padding>
+               <children>
+                  <Label style="-fx-font-weight: bold; -fx-text-fill: #1e3a8a;" text="Total Instructors">
+                     <font>
+                        <Font size="16" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblTotalInstructors" style="-fx-text-fill: #2980b9;" text="12">
+                     <font>
+                        <Font name="System Bold" size="32.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox layoutX="524.0" layoutY="74.0" prefHeight="120" prefWidth="220.0" style="-fx-background-color: white; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, #00000033, 5, 0, 2, 2);">
+               <padding>
+                  <Insets left="20" top="15" />
+               </padding>
+               <children>
+                  <Label style="-fx-font-weight: bold; -fx-text-fill: #1e3a8a;" text="sale">
+                     <font>
+                        <Font size="16" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblActiveLessons" style="-fx-text-fill: #e67e22;" text="24">
+                     <font>
+                        <Font name="System Bold" size="32.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <VBox layoutX="795.0" layoutY="74.0" prefHeight="120" prefWidth="220.0" style="-fx-background-color: white; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, #00000033, 5, 0, 2, 2);">
+               <padding>
+                  <Insets left="20" top="15" />
+               </padding>
+               <children>
+                  <Label style="-fx-font-weight: bold; -fx-text-fill: #1e3a8a;" text="Monthly Income">
+                     <font>
+                        <Font size="16" />
+                     </font>
+                  </Label>
+                  <Label fx:id="lblMonthlyIncome" style="-fx-text-fill: #8e44ad;" text="Rs. 120,000">
+                     <font>
+                        <Font name="System Bold" size="28.0" />
+                     </font>
+                  </Label>
+               </children>
+            </VBox>
+            <HBox layoutX="67.0" layoutY="273.0" prefHeight="299.0" prefWidth="1078.0" spacing="40.0">
+               <children>
+                  <VBox prefHeight="300.0" prefWidth="480.0" style="-fx-background-color: white; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, #00000033, 5, 0, 2, 2);">
+                     <padding>
+                        <Insets left="15" top="15" />
+                     </padding>
+                     <children>
+                        <Label style="-fx-font-weight: bold; -fx-text-fill: #1e3a8a;" text="Monthly sale">
+                           <font>
+                              <Font size="16" />
+                           </font>
+                        </Label>
+                        <PieChart fx:id="studentDistributionChart" prefHeight="300" prefWidth="480" />
+                     </children>
+                  </VBox>
+                  <VBox prefWidth="500.0" style="-fx-background-color: white; -fx-background-radius: 12; -fx-effect: dropshadow(gaussian, #00000033, 5, 0, 2, 2);">
+                     <padding>
+                        <Insets left="15" top="15" />
+                     </padding>
+                     <children>
+                        <Label style="-fx-font-weight: bold; -fx-text-fill: #1e3a8a;" text="Monthly Income Overview">
+                           <font>
+                              <Font size="16" />
+                           </font>
+                        </Label>
+                        <BarChart fx:id="incomeBarChart" prefHeight="300" prefWidth="580">
+                           <xAxis>
+                              <CategoryAxis label="Month" />
+                           </xAxis>
+                           <yAxis>
+                              <NumberAxis label="Income (Rs.)" />
+                           </yAxis>
+                        </BarChart>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+         </children></AnchorPane>
     </children>
 </AnchorPane>

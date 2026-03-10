@@ -6,18 +6,25 @@
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane prefHeight="700.0" prefWidth="1209.0" style="-fx-background-color: #E9F1F6; -fx-background-radius: 10; -fx-border-color: blue; -fx-border-width: 3px; -fx-border-radius: 10;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.project.printify.controller.CustomerPageController">
+<AnchorPane prefHeight="700.0" prefWidth="1209.0" style="-fx-background-color: #E9F1F6; -fx-background-radius: 10; -fx-border-color: #070B6E; -fx-border-width: 4px; -fx-border-radius: 7;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.project.printify.controller.CustomerPageController">
     <children>
-        <VBox prefHeight="200.0" prefWidth="100.0" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="15.0" AnchorPane.rightAnchor="20.0" AnchorPane.topAnchor="30.0">
+      <ImageView cache="true" fitHeight="700.0" fitWidth="1209.0" nodeOrientation="INHERIT" opacity="0.24" pickOnBounds="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@../images/backgroundimage.png" />
+         </image>
+      </ImageView>
+        <VBox layoutX="-17.0" layoutY="14.0" prefHeight="200.0" prefWidth="100.0" AnchorPane.bottomAnchor="-0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
             <children>
-                <Label text="Customer Management" textFill="#023c73">
+                <Label style="-fx-font-family: 𝙲𝚞𝚜𝚝𝚘𝚖𝚎𝚛 𝙼𝚊𝚗𝚊𝚐𝚎𝚖𝚎𝚗𝚝;" text="Customer Management" textFill="#023c73">
                     <font>
-                        <Font name="Corbel Bold" size="35.0" />
+                        <Font name="Georgia Bold" size="35.0" />
                     </font>
                     <VBox.margin>
                         <Insets bottom="50.0" left="10.0" top="10.0" />
@@ -33,7 +40,7 @@
                         <Insets right="20.0" />
                      </HBox.margin>
                   </Label>
-                  <Label fx:id="textId" prefHeight="25.0" prefWidth="249.0"  style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <Label fx:id="textId" prefHeight="25.0" prefWidth="249.0" style="-fx-background-color: white; -fx-border-color: #173357; -fx-border-radius: 13; -fx-background-radius: 13;" />
                   <Label text="Name" textAlignment="CENTER">
                      <font>
                         <Font name="System Bold" size="14.0" />
@@ -42,7 +49,7 @@
                         <Insets left="80.0" right="30.0" />
                      </HBox.margin>
                   </Label>
-                  <TextField fx:id="textName" prefHeight="25.0" prefWidth="249.0" promptText="ENTER YOUR NAME" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <TextField fx:id="textName" prefHeight="25.0" prefWidth="249.0" promptText="ENTER YOUR NAME" style="-fx-background-color: white; -fx-border-color: #173357; -fx-border-radius: 13; -fx-background-radius: 13;" />
                </children>
                <VBox.margin>
                   <Insets bottom="20.0" left="30.0" />
@@ -58,7 +65,7 @@
                         <Insets right="62.0" />
                      </HBox.margin>
                   </Label>
-                  <TextField fx:id="textEmail" prefHeight="25.0" prefWidth="249.0" promptText="ENTER YOUR EMAIL" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <TextField fx:id="textEmail" prefHeight="25.0" prefWidth="249.0" promptText="ENTER YOUR EMAIL" style="-fx-background-color: white; -fx-border-color: #173357; -fx-border-radius: 13; -fx-background-radius: 13;" />
                   <Label text="Contact" textAlignment="CENTER">
                      <font>
                         <Font name="System Bold" size="14.0" />
@@ -67,7 +74,7 @@
                         <Insets left="80.0" right="20.0" />
                      </HBox.margin>
                   </Label>
-                  <TextField fx:id="textContact" prefHeight="25.0" prefWidth="249.0" promptText="ENTER YOUR CONTACT" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <TextField fx:id="textContact" prefHeight="25.0" prefWidth="249.0" promptText="ENTER YOUR CONTACT" style="-fx-background-color: white; -fx-border-color: #010714; -fx-border-radius: 13; -fx-background-radius: 13;" />
                </children>
                <VBox.margin>
                   <Insets bottom="20.0" left="30.0" />
@@ -83,7 +90,7 @@
                         <Insets right="45.0" />
                      </HBox.margin>
                   </Label>
-                  <TextField fx:id="textAddress" prefHeight="25.0" prefWidth="249.0" promptText="ENTER YOUR ADDRESS" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <TextField fx:id="textAddress" prefHeight="25.0" prefWidth="249.0" promptText="ENTER YOUR ADDRESS" style="-fx-background-color: white; -fx-border-color: #173357; -fx-border-radius: 13; -fx-background-radius: 13;" />
                   <Label text="Date " textAlignment="CENTER">
                      <font>
                         <Font name="System Bold" size="14.0" />
@@ -92,7 +99,7 @@
                         <Insets left="80.0" right="35.0" />
                      </HBox.margin>
                   </Label>
-                  <TextField fx:id="textDate" prefHeight="25.0" prefWidth="249.0" style="-fx-background-color: E9F1F6; -fx-border-color: #2196f3; -fx-border-radius: 5; -fx-background-radius: 5;" />
+                  <TextField fx:id="textDate" prefHeight="25.0" prefWidth="249.0" style="-fx-background-color: white; -fx-border-color: #173357; -fx-border-radius: 13; -fx-background-radius: 13;" />
                </children>
                <VBox.margin>
                   <Insets bottom="20.0" left="30.0" />
@@ -100,21 +107,24 @@
             </HBox>
             <HBox alignment="CENTER_RIGHT" prefHeight="25.0" prefWidth="1153.0" spacing="30.0">
                <children>
-                  <Button mnemonicParsing="false" onAction="#onActionSave" prefWidth="100.0" style="-fx-background-color: #74b9ff; -fx-border-color: #0984e3; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="Save">
+                  <Button mnemonicParsing="false" onAction="#onActionSave" prefWidth="100.0" style="-fx-background-color: #98D6C9; -fx-border-color: #173357; -fx-background-radius: 13; -fx-border-radius: 13; -fx-border-width: 3;" text="Save">
                      <font>
                         <Font name="System Bold" size="12.0" />
                      </font></Button>
-                  <Button mnemonicParsing="false" onAction="#onActionUpdate" prefWidth="100.0" style="-fx-background-color: #55efc4; -fx-border-color: #00b894; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="Update">
+                  <Button mnemonicParsing="false" onAction="#onActionUpdate" prefWidth="100.0" style="-fx-background-color: #98D6C9; -fx-border-color: #173357; -fx-background-radius: 13; -fx-border-radius: 13; -fx-border-width: 3;" text="Update">
                      <font>
                         <Font name="System Bold" size="12.0" />
                      </font>
                   </Button>
-                  <Button mnemonicParsing="false" onAction="#onActionDelete" prefWidth="100.0" style="-fx-background-color: #ff7675; -fx-border-color: #d63031; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="Delete">
+                  <Button mnemonicParsing="false" onAction="#onActionDelete" prefHeight="200.0" prefWidth="100.0" style="-fx-background-color: #ff7675; -fx-border-color: #173357; -fx-background-radius: 13; -fx-border-radius: 13; -fx-border-width: 3;" text="Delete">
                      <font>
                         <Font name="System Bold" size="12.0" />
                      </font>
+                     <opaqueInsets>
+                        <Insets right="10.0" />
+                     </opaqueInsets>
                   </Button>
-                  <Button mnemonicParsing="false" onAction="#onActionClear" prefWidth="100.0" style="-fx-background-color: #dfe6e9; -fx-border-color: #636e72; -fx-background-radius: 5; -fx-border-radius: 5; -fx-border-width: 2;" text="Clear">
+                  <Button mnemonicParsing="false" onAction="#onActionClear" prefWidth="100.0" style="-fx-background-color: #dfe6e9; -fx-border-color: #173357; -fx-background-radius: 13; -fx-border-radius: 13; -fx-border-width: 3;" text="Clear">
                      <font>
                         <Font name="System Bold" size="12.0" />
                      </font>
@@ -123,9 +133,18 @@
                <VBox.margin>
                   <Insets right="50.0" />
                </VBox.margin>
+               <opaqueInsets>
+                  <Insets right="10.0" />
+               </opaqueInsets>
+               <padding>
+                  <Insets right="10.0" />
+               </padding>
             </HBox>
-            </children></VBox>
-      <TableView fx:id="tblCustomer" prefHeight="200.0" prefWidth="200.0" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0">
+            </children>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets></VBox>
+      <TableView fx:id="tblCustomer" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #C1CCE8; -fx-border-color: #173357; -fx-border-radius: 10; -fx-border-width: 2;" AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0">
         <columns>
           <TableColumn fx:id="colId" prefWidth="75.0" text="Customer Id" />
           <TableColumn fx:id="colName" prefWidth="75.0" text="Customer Name" />
